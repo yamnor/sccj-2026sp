@@ -33,7 +33,7 @@ Typst は、パッケージを **データディレクトリ** 下の
 
 実際のパスは環境で異なるため、`typst info` を実行し **Package path** を確認してください。
 
-このリポジトリの **ルート一式**（`typst.toml`・`lib.typ`・`sccj_2026sp.typ`・`template/` など）を、次へコピーします。
+このリポジトリの一式（`typst.toml`・`lib.typ`・`sccj_2026sp.typ`・`template/` など）を、以下のパスにコピーします。
 
 `{data-dir}/typst/packages/local/sccj-2026sp/{version}/`
 

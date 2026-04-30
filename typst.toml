@@ -1,0 +1,17 @@
+[package]
+name = "sccj-2026sp"
+version = "0.1.0"
+compiler = "0.11.0"
+entrypoint = "lib.typ"
+authors = ["yamnor <https://nory.jp/>"]
+repository = "https://github.com/yamnor/sccj-2026sp"
+license = "MIT"
+description = "Conference abstracts for the SCCJ 2026 Spring Meeting."
+keywords = ["sccj", "computer-chemistry", "conference", "abstract", "japanese"]
+categories = ["paper"]
+disciplines = ["chemistry"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
